@@ -1,6 +1,6 @@
 # Technical Spike: Token Minimization
-## Why the tech spike?
-Explore minimizing token expenditure while ensuring category outputs remain effective for scoring. We have a limited budget for LLM spending.
+## Why the technical spike?
+Explore ways to minimize token usage while keeping category outputs effective for scoring. We have a limited budget for LLM spending.
 ## Targeted Technologies:
 GPT OSS-20B
 Gemini-3.5-flash-lite
